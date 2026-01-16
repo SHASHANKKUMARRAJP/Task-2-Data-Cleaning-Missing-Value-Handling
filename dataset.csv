@@ -1,0 +1,16 @@
+StudentID,Name,Age,Gender,Marks,Attendance,City,Department
+1,Aarav,20,Male,85,92,Bangalore,CS
+2,Ananya,21,Female,78,,Hyderabad,IT
+3,Rohan,,Male,90,88,,CS
+4,Priya,22,Female,,95,Chennai,AI
+5,Karan,20,Male,65,,Mumbai,
+6,Neha,,Female,72,85,Delhi,IT
+7,Arjun,23,Male,88,90,Bangalore,CS
+8,Meera,21,Female,,80,Hyderabad,AI
+9,Rahul,22,Male,70,,Kolkata,CS
+10,Sneha,20,Female,95,98,,IT
+11,Varun,,Male,60,70,Pune,
+12,Pooja,23,Female,82,,Chennai,AI
+13,Amit,21,Male,,75,Delhi,CS
+14,Kavya,22,Female,89,92,Bangalore,IT
+15,Nikhil,20,Male,68,,Mumbai,CS
